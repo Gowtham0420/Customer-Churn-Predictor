@@ -56,7 +56,7 @@ streamlit run app.py
 
 ## Live demo
 
-Link will be added after deployment.
+https://customer-churn-predictor-al3v2knodo6x8pzz9qljjs.streamlit.app/
 
 ## What I can imporve next
 
